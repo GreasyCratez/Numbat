@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "id": "numbat",
+  "kind": "effect",
+  "style": "modulation",
+  "family": "Mod",
+  "tags": ["phaser", "vibrato", "stereo", "tempo-sync", "pedal-style", "circuit-bent"],
+  "clap": ["audio-effect", "phaser", "stereo"],
+  "vst3": "Fx|Modulation"
+}
