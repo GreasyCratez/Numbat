@@ -21,6 +21,7 @@
 // knob values are the pedal's 0..127 positions; docs/CC-MAP.md shows the CC numbers (the pedal's own chart).
 
 #include "mpc_plugin.h"
+#include "gc_preset_report.h"   // the MPC's knobs follow a preset pick
 #include "numbat_engine.h"
 #include "numbat_params.h"
 
@@ -331,7 +332,7 @@ private:
         i.name = "Numbat";
         i.vendor = "GreasyCratez";
         i.uniqueId = MPC_FOURCC('C', 'c', 'n', 'z');   // == "uid" in plugin.json
-        i.version = 1000;
+        i.version = 2020;
         i.isInstrument = false;
         i.numInputs = 2;
         i.numOutputs = 2;
@@ -516,4 +517,4 @@ private:
     std::atomic<int> stage_{ kStageIdle };
 };
 
-MPC_PLUGIN_ENTRY(Numbat)
+GC_PLUGIN_ENTRY(Numbat)

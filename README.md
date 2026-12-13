@@ -4,7 +4,7 @@ An analog-style phaser effect for the Akai MPC, modelled on a 2 / 4 / 6 stage an
 
 It had an earlier name until 0.2.0 (2026-12-10) and was redrawn. The uid `Ccnz` is unchanged, so remove any older folder of this plugin (its earlier name) from the MPC before installing this one.
 
-**Status:** 0.2.1 (2026-12-10): skin only: the status LEDs glow when on and stay dark when off, so a footswitch's state reads at a glance (`tools/led_glow.py`). Validator 0 errors / 0 warnings, host_sim PASS, Q-Links unchanged. Tested on the MPC Key 61 (MPC OS 3.10.1.12), 2026-12-10.
+**Status:** 0.2.2 (2026-12-12): preset-pick fix only (the knobs follow a preset picked in the PRESET menu); built and tested offline, not yet tried on an MPC. 0.2.1 (2026-12-10): skin only: the status LEDs glow when on and stay dark when off, so a footswitch's state reads at a glance (`tools/led_glow.py`). Validator 0 errors / 0 warnings, host_sim PASS, Q-Links unchanged. Tested on the MPC Key 61 (MPC OS 3.10.1.12), 2026-12-10.
 
 ## What it is
 - 2/4/6 first-order allpass stages, feedback (Feed), dry/wet Mix, Volume, Rate, Depth (octaves of sweep), Form (the rise/fall split).
@@ -27,6 +27,7 @@ No licensed code; DSP is original.
 
 ## Changes
 
+* **0.2.2** (2026-12-12): picking a preset in the MPC's PRESET menu now moves the knobs on the screen to the preset's values. Before, the sound changed but the knobs kept showing the old settings. Sound and parameters unchanged.
 * **0.2.1** (2026-12-10): first public release. The status LEDs glow when on and stay dark when off. Skin only.
 
 ## Contact
