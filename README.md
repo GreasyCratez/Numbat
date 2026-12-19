@@ -1,5 +1,7 @@
 # Numbat (GreasyCratez, uid `Ccnz`, BENT rev GC-61)
 
+![Numbat](docs/screenshots/numbat.png)
+
 An analog-style phaser effect for the Akai MPC, modelled on a 2 / 4 / 6 stage analog phaser pedal. It has a honey-amber BENT page and a numbat mascot.
 
 It had an earlier name until 0.2.0 (2026-12-10) and was redrawn. The uid `Ccnz` is unchanged, so remove any older folder of this plugin (its earlier name) from the MPC before installing this one.
