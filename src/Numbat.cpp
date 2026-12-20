@@ -332,7 +332,7 @@ private:
         i.name = "Numbat";
         i.vendor = "GreasyCratez";
         i.uniqueId = MPC_FOURCC('C', 'c', 'n', 'z');   // == "uid" in plugin.json
-        i.version = 2020;
+        i.version = 2030;
         i.isInstrument = false;
         i.numInputs = 2;
         i.numOutputs = 2;
