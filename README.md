@@ -6,7 +6,7 @@ An analog-style phaser effect for the Akai MPC, modelled on a 2 / 4 / 6 stage an
 
 It had an earlier name until 0.2.0 (2026-12-10) and was redrawn. The uid `Ccnz` is unchanged, so remove any older folder of this plugin (its earlier name) from the MPC before installing this one.
 
-**Status:** 0.2.3 (2026-12-20): BENT page only: the Greasy.wtf mark replaces the old crate logo; sound, parameters and Q-Links unchanged. Tested on the MPC Key 61 (MPC OS 3.11.0.12), 2026-12-20, while still numbered 0.2.2 (only the version number changed after that test). 0.2.2 (2026-12-12): preset-pick fix only (the knobs follow a preset picked in the PRESET menu). 0.2.1 (2026-12-10): skin only: the status LEDs glow when on and stay dark when off, so a footswitch's state reads at a glance (`tools/led_glow.py`). Validator 0 errors / 0 warnings, host_sim PASS, Q-Links unchanged. Tested on the MPC Key 61 (MPC OS 3.10.1.12), 2026-12-10.
+**Status:** 0.3.0 (2026-12-22): 3D face, skin only; tested on the MPC Key 61 (MPC OS 3.11.0.12), 2026-12-22. 0.2.3 (2026-12-20): BENT page only: the Greasy.wtf mark replaces the old crate logo; sound, parameters and Q-Links unchanged. Tested on the MPC Key 61 (MPC OS 3.11.0.12), 2026-12-20, while still numbered 0.2.2 (only the version number changed after that test). 0.2.2 (2026-12-12): preset-pick fix only (the knobs follow a preset picked in the PRESET menu). 0.2.1 (2026-12-10): skin only: the status LEDs glow when on and stay dark when off, so a footswitch's state reads at a glance (`tools/led_glow.py`). Validator 0 errors / 0 warnings, host_sim PASS, Q-Links unchanged. Tested on the MPC Key 61 (MPC OS 3.10.1.12), 2026-12-10.
 
 ## What it is
 - 2/4/6 first-order allpass stages, feedback (Feed), dry/wet Mix, Volume, Rate, Depth (octaves of sweep), Form (the rise/fall split).
@@ -29,6 +29,7 @@ No licensed code; DSP is original.
 
 ## Changes
 
+* **0.3.0** (2026-12-22): 3D face. The pedal and its hidden panel are two real boxes on the wooden desk: deep oxblood enamel, cherry knobs, raised NUMBAT lettering, a sunk ONE CYCLE screen, larger print and value windows. Same controls, order, pages and Q-Links; sound and parameters unchanged.
 * **0.2.3** (2026-12-20): BENT page: the Greasy.wtf mark replaces the old crate logo. Sound, parameters, Q-Links unchanged.
 * **0.2.2** (2026-12-12): picking a preset in the MPC's PRESET menu now moves the knobs on the screen to the preset's values. Before, the sound changed but the knobs kept showing the old settings. Sound and parameters unchanged.
 * **0.2.1** (2026-12-10): first public release. The status LEDs glow when on and stay dark when off. Skin only.

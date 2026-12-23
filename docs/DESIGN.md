@@ -41,3 +41,11 @@ A drawing of the numbat digging in a record crate stood beside the word at first
 
 ## Still differs
 No analog component spread; wordmark and mascot are original; the pedal's LED behaviours are simplified.
+
+## 3D face 0.3.0 (2026-12-22)
+
+PEDAL and HIDDEN are one baked Blender picture (`tools/chassis/`), made by `tools/face3d.py` with the family kit
+`tools/stomp3d/`. Positions are the old page's, nudged by up to about 16 px so nothing hides behind a knob; print is 17.5 px
+or more. The lettering is `numbat_word.py` unchanged, raised off the enamel; still no drips, no animal. The kit's LEDs glow by themselves, so `led_glow.py` is no longer
+run by `build_all.py`. To change the face: edit `face3d.py`, then `python tools/stomp3d/bake.py --check`, `bake.py`, `check.py`,
+`build_all.py`.
